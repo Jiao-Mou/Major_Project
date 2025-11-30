@@ -9,5 +9,5 @@ find_package(fmt REQUIRED)
 include_directories(${OpenCV_INCLUDE_DIRS})
 include_directories(${PROJECT_SOURCE_DIR})
 
-add_executable(main src/main.cpp tasks/detector.cpp)
+add_executable(main src/main.cpp tasks/detector.cpp io/camera.cpp)
 target_link_libraries(main ${OpenCV_LIBS} fmt::fmt)

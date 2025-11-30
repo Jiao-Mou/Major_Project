@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/ly/桌面/Major_project/project_final/build",
+  "command": "/usr/bin/g++ -I/home/ly/桌面/Major_project/project_final -isystem /usr/include/opencv4 -g -std=gnu++17 -o CMakeFiles/main.dir/src/main.cpp.o -c /home/ly/桌面/Major_project/project_final/src/main.cpp",
+  "file": "/home/ly/桌面/Major_project/project_final/src/main.cpp",
+  "output": "CMakeFiles/main.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/ly/桌面/Major_project/project_final/build",
+  "command": "/usr/bin/g++ -I/home/ly/桌面/Major_project/project_final -isystem /usr/include/opencv4 -g -std=gnu++17 -o CMakeFiles/main.dir/tasks/detector.cpp.o -c /home/ly/桌面/Major_project/project_final/tasks/detector.cpp",
+  "file": "/home/ly/桌面/Major_project/project_final/tasks/detector.cpp",
+  "output": "CMakeFiles/main.dir/tasks/detector.cpp.o"
+},
+{
+  "directory": "/home/ly/桌面/Major_project/project_final/build",
+  "command": "/usr/bin/g++ -I/home/ly/桌面/Major_project/project_final -isystem /usr/include/opencv4 -g -std=gnu++17 -o CMakeFiles/main.dir/io/camera.cpp.o -c /home/ly/桌面/Major_project/project_final/io/camera.cpp",
+  "file": "/home/ly/桌面/Major_project/project_final/io/camera.cpp",
+  "output": "CMakeFiles/main.dir/io/camera.cpp.o"
+}
+]

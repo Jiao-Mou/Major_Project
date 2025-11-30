@@ -1,7 +1,7 @@
 #ifndef IO_CAMERA__HPP
 #define IO_CAMERA__HPP
 
-#include <CameraApi.h>
+#include </home/ly/桌面/Major_project/project_final/io/MvCameraControl.h>
 
 #include <opencv2/opencv.hpp>
 
